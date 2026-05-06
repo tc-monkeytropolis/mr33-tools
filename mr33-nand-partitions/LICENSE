@@ -1,0 +1,11 @@
+This project is licensed under the GNU General Public License v2.0.
+
+The full text of GPL-2.0 is available at:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+The kernel module source carries an SPDX-License-Identifier: GPL-2.0
+header. The donor module under donor/ is a Linux kernel module and is
+GPL-2.0 by virtue of being derived from the kernel.
+
+When committing this repo, you may wish to replace this file with the
+full GPL-2.0 license text, fetched from the URL above.

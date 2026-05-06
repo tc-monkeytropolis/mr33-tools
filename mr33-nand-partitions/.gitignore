@@ -1,0 +1,37 @@
+# kbuild artifacts
+*.o
+*.o.cmd
+*.ko
+*.ko.cmd
+*.mod
+*.mod.c
+*.mod.o
+*.mod.o.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+.*.cmd
+
+# Output of the graft step (the actual build product). Comment this out
+# if you want to commit a known-good build.
+nand_partitions_grafted.ko
+
+# Things prepare-kernel.sh fetches/extracts.
+linux-3.14.43
+linux-3.14.43-src/
+gcc-linaro-arm-linux-gnueabihf-4.8-2014.01_linux/
+gcc-linaro-*.tar.xz
+
+# The donor .ko is checked in; uncomment if you'd rather track it
+# elsewhere or fetch it on demand:
+# donor/*.ko
+
+# Device's config; you provide this locally.
+device-config.gz
+
+# Editor / OS noise
+*.swp
+*~
+.DS_Store
+__pycache__/
+*.pyc
